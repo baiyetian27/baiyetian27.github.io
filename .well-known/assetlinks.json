@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.xiyue.notes",
+    "sha256_cert_fingerprints": ["05:9C:EC:BA:A1:E4:F4:31:2B:30:34:04:AC:C0:40:BB:61:98:26:B1:DC:E5:A6:9D:7E:89:86:C9:FD:49:37:CF"]
+  }
+}]
